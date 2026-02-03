@@ -1,0 +1,55 @@
+{
+    "serial_history": [
+        {
+            "port": "COM4",
+            "baudrate": 115200,
+            "bytesize": 8,
+            "parity": "N",
+            "stopbits": 1
+        }
+    ],
+    "wifi_history": [
+        {
+            "ssid": "WXKJ",
+            "password": "greatsoft789",
+            "use_dhcp": true,
+            "static_ip": "",
+            "subnet_mask": "255.255.255.0",
+            "gateway": "",
+            "dns": ""
+        },
+        {
+            "ssid": "周景鑫的真我 GT Neo5",
+            "password": "12345679",
+            "use_dhcp": true,
+            "static_ip": "",
+            "subnet_mask": "255.255.255.0",
+            "gateway": "",
+            "dns": ""
+        },
+        {
+            "ssid": "HHRJ",
+            "password": "",
+            "use_dhcp": true,
+            "static_ip": "",
+            "subnet_mask": "255.255.255.0",
+            "gateway": "",
+            "dns": ""
+        }
+    ],
+    "ui_settings": {
+        "window_width": 900,
+        "window_height": 700,
+        "log_max_lines": 1000,
+        "show_timestamp": true,
+        "font_family": "Consolas",
+        "font_size": 10
+    },
+    "current_serial_config": {
+        "port": "COM4",
+        "baudrate": 115200,
+        "bytesize": 8,
+        "parity": "N",
+        "stopbits": 1
+    }
+}

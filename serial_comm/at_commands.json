@@ -1,0 +1,44 @@
+{
+    "wifi_set": {
+        "command": "AT+WIFI={ssid},{password}",
+        "description": "设置WiFi SSID和密码",
+        "response_pattern": "OK|ERROR",
+        "timeout": 5.0
+    },
+    "ip_config": {
+        "command": "AT+IP={mode},{ip},{mask},{gateway}",
+        "description": "配置IP地址（mode: 0=DHCP, 1=静态）",
+        "response_pattern": "OK|ERROR",
+        "timeout": 5.0
+    },
+    "dhcp_enable": {
+        "command": "AT+DHCP={enable}",
+        "description": "启用/禁用DHCP（0=禁用, 1=启用）",
+        "response_pattern": "OK|ERROR",
+        "timeout": 3.0
+    },
+    "save_config": {
+        "command": "AT+SAVE",
+        "description": "保存配置到Flash",
+        "response_pattern": "OK|ERROR",
+        "timeout": 5.0
+    },
+    "reset_device": {
+        "command": "AT+RESET",
+        "description": "重启设备",
+        "response_pattern": "OK|ERROR",
+        "timeout": 3.0
+    },
+    "get_status": {
+        "command": "AT+STATUS?",
+        "description": "获取设备状态",
+        "response_pattern": ".+",
+        "timeout": 3.0
+    },
+    "scan_wifi": {
+        "command": "AT+SCAN",
+        "description": "扫描WiFi网络",
+        "response_pattern": ".+",
+        "timeout": 15.0
+    }
+}
